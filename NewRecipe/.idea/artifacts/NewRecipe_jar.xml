@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="NewRecipe:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/NewRecipe_jar</output-path>
+    <root id="archive" name="NewRecipe.jar">
+      <element id="module-output" name="NewRecipe" />
+    </root>
+  </artifact>
+</component>

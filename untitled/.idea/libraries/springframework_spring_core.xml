@@ -1,0 +1,13 @@
+<component name="libraryTable">
+  <library name="springframework.spring.core" type="repository">
+    <properties maven-id="org.springframework:spring-core:4.1.0.RELEASE">
+      <exclude>
+        <dependency maven-id="commons-logging:commons-logging" />
+        <dependency maven-id="org.springframework:spring-core" />
+      </exclude>
+    </properties>
+    <CLASSES />
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
